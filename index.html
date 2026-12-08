@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Chikamso &amp; Chigekwu | PreciousPeace 2027</title>
+<meta name="description" content="Together with their families, we joyfully invite you to the wedding of Chikamso and Chigekwu. Saturday, 2nd January 2027. #PreciousPeace2027" />
+<meta name="claude:search" content="A wedding invitation website with an animated envelope opening, a full-screen photo hero, a live countdown, event details with map links, a photo gallery, a music player and an RSVP form. Purple, blush and gold with rose illustrations. Other names: digital wedding invitation, e-invite, wedding website." />
+<meta property="og:title" content="Chikamso &amp; Chigekwu | PreciousPeace 2027" />
+<meta property="og:description" content="Saturday, 2nd January 2027. You are warmly invited." />
+<meta property="og:image" content="photos/photo-7.jpeg" />
+<meta name="theme-color" content="#1B0F22" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Rose illustrations, reused by the letter and the invitation card -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="rose-pink" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="50" fill="#E9B6C9"/>
+      <path d="M60 14c-26 0-44 20-44 44 0 24 20 42 44 42 6 0 12-1 17-3-14-5-22-17-22-32 0-17 12-30 27-33-7-12-16-18-22-18z" fill="#D98BAA"/>
+      <path d="M60 30c14 0 24 11 24 25 0 13-10 23-23 23-12 0-21-9-21-21 0-12 9-20 20-20 7 0 13 5 13 12 0 6-5 10-10 10-4 0-7-3-7-7 0-3 2-5 4-5" fill="none" stroke="#8E3F66" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="60" cy="60" r="8" fill="#A4466F"/>
+    </symbol>
+    <symbol id="rose-cream" viewBox="0 0 120 120">
+      <circle cx="60" cy="60" r="50" fill="#FBEBC0"/>
+      <path d="M60 14c-26 0-44 20-44 44 0 24 20 42 44 42 6 0 12-1 17-3-14-5-22-17-22-32 0-17 12-30 27-33-7-12-16-18-22-18z" fill="#F0D48F"/>
+      <path d="M60 30c14 0 24 11 24 25 0 13-10 23-23 23-12 0-21-9-21-21 0-12 9-20 20-20 7 0 13 5 13 12 0 6-5 10-10 10-4 0-7-3-7-7 0-3 2-5 4-5" fill="none" stroke="#B88A3A" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="60" cy="60" r="8" fill="#C9A45C"/>
+    </symbol>
+    <symbol id="leaf" viewBox="0 0 80 40">
+      <path d="M2 20 C 22 0, 58 2, 78 20 C 58 38, 22 40, 2 20Z" fill="#7D9A7F"/>
+      <path d="M8 20 H70" stroke="#5F7D62" stroke-width="1.5" fill="none"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="cover">
+  <div class="stage">
+    <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the invitation">
+      <div class="letter" aria-hidden="true">
+        <svg class="flower tl" viewBox="0 0 120 120"><use href="#rose-pink"/></svg>
+        <svg class="flower br" viewBox="0 0 120 120"><use href="#rose-cream"/></svg>
+        <p class="title">PreciousPeace 2027</p>
+        <p class="lead">Together with their families</p>
+        <p class="names">Chikamso <span class="amp">&amp;</span> Chigekwu</p>
+        <p class="date">Saturday, 2nd January 2027</p>
+      </div>
+      <div class="body-front">
+        <p class="front-names">Chikamso <span class="amp">&amp;</span> Chigekwu</p>
+        <p class="front-date">Saturday, 2nd January 2027</p>
+      </div>
+      <div class="flap"></div>
+      <button class="seal" id="seal" tabindex="-1" aria-hidden="true">C&amp;C</button>
+    </div>
+    <p class="tap-hint">Tap the envelope to open</p>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <img src="photos/photo-7.jpeg" alt="Chikamso and Chigekwu in matching purple outfits" />
+  <div class="hero-text">
+    <p class="lead r" style="--d:.1s">Together with their families</p>
+    <h1 class="names-hero">
+      <span class="script r" style="--d:.25s">Chikamso</span>
+      <span class="amp r" style="--d:.4s">&amp;</span>
+      <span class="script r" style="--d:.5s">Chigekwu</span>
+    </h1>
+    <p class="date r" style="--d:.7s">Saturday, 2nd January 2027</p>
+    <p class="hashtag r" style="--d:.85s">#PreciousPeace2027</p>
+    <a class="scroll-cue r" style="--d:1s" href="#countdown">Scroll down</a>
+  </div>
+</header>
+
+<section id="countdown">
+  <div class="wrap">
+    <p class="kicker rv">Save the date</p>
+    <h2 class="rv" style="--d:.1s">Counting down</h2>
+    <div class="count rv" style="--d:.2s" id="count">
+      <div><span id="d">--</span><small>days</small></div>
+      <div><span id="h">--</span><small>hours</small></div>
+      <div><span id="m">--</span><small>minutes</small></div>
+      <div><span id="s">--</span><small>seconds</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="details">
+  <div class="wrap">
+    <p class="kicker rv">You are invited</p>
+    <h2 class="rv" style="--d:.1s">Invitation details</h2>
+
+    <div class="invite-card rv" style="--d:.2s">
+      <svg class="flower tl" viewBox="0 0 120 120"><use href="#rose-pink"/></svg>
+      <svg class="flower tr" viewBox="0 0 120 120"><use href="#rose-cream"/></svg>
+      <svg class="flower bl" viewBox="0 0 120 120"><use href="#rose-cream"/></svg>
+      <svg class="flower br" viewBox="0 0 120 120"><use href="#rose-pink"/></svg>
+      <p class="title">PreciousPeace 2027</p>
+      <p class="lead2">Joyfully invites you to the wedding ceremony of their children</p>
+      <p class="families">
+        The families of Mr. &amp; Mrs. Ezekiel Adumekwe, of Umuokwaraire Umueshi, and Chief &amp; Lolo John Duruanyim (Anyim 1), of Ogboza Amanator, both in Ideato South L.G.A., Imo State
+      </p>
+      <p class="couple">Chikamso<span class="amp">&amp;</span>Chigekwu</p>
+      <p class="full">Chikamso Peace Adumekwe<br />and Chigekwu Precious Duruanyim</p>
+    </div>
+
+    <div class="event rv" style="--d:.1s">
+      <h3>Wedding ceremony</h3>
+      <p class="when">Saturday, 2nd January 2027 · 10:00 AM</p>
+      <p class="where">St. Paul's Anglican Church, Amanator</p>
+      <p class="where">Ideato South, Imo State</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=St+Paul%27s+Anglican+Church+Amanator+Imo+State" target="_blank" rel="noopener">Get directions</a>
+    </div>
+
+    <div class="event rv" style="--d:.2s">
+      <h3>Reception</h3>
+      <p class="when">Follows the ceremony</p>
+      <p class="where">Chief John's Compound</p>
+      <p class="where">Ogboza Amanator, Ideato South</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Chief+John+Compound+Ogboza+Amanator+Imo+State" target="_blank" rel="noopener">Get directions</a>
+    </div>
+
+    <div class="event rv" style="--d:.3s">
+      <h3>Colour of the day</h3>
+      <div class="colours">
+        <figure><i style="background:#FBF6EF"></i>White</figure>
+        <figure><i style="background:#5B2E73"></i>Purple</figure>
+        <figure><i style="background:#E8C3D6"></i>Lilac pink</figure>
+        <figure><i style="background:#C9CCD6"></i>Silver</figure>
+      </div>
+    </div>
+
+    <p class="toast rv" style="--d:.2s">Since we met, life has become more peaceful, beautiful, and meaningful. Here's to the love that brought us together and the forever we now share. Cheers to us!</p>
+  </div>
+</section>
+
+
+<section id="travel">
+  <div class="wrap">
+    <p class="kicker rv">Getting there</p>
+    <h2 class="rv" style="--d:.1s">Travel directions</h2>
+    <p class="sub rv" style="--d:.15s">Choose the city you are travelling from.</p>
+
+    <div class="travel-tabs rv" style="--d:.2s" role="tablist" aria-label="Where you are travelling from">
+      <button role="tab" id="tab-owerri" aria-controls="route-owerri" aria-selected="true" data-route="owerri">From Owerri</button>
+      <button role="tab" id="tab-lagos" aria-controls="route-lagos" aria-selected="false" data-route="lagos">From Lagos</button>
+      <button role="tab" id="tab-onitsha" aria-controls="route-onitsha" aria-selected="false" data-route="onitsha">From Onitsha</button>
+    </div>
+
+    <div class="route show" id="route-owerri" role="tabpanel" aria-labelledby="tab-owerri">
+      <h3>From Owerri</h3>
+      <ol>
+        <li><span><strong>Board a motor at Warehouse Park</strong>, Owerri, going to Orlu.</span></li>
+        <li><span><strong>Stay on the motor to Total, Orlu</strong>, and get off at the Total filling station.</span></li>
+        <li><span><strong>Take a motor from Total, Orlu</strong> to Eke Ogboza or Hall Ogboza.</span></li>
+      </ol>
+      <div class="map">
+        <iframe title="Google Map showing Eke Ogboza, Ogboza Amanator, Imo State" src="https://www.google.com/maps?q=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+
+    <div class="route" id="route-lagos" role="tabpanel" aria-labelledby="tab-lagos">
+      <h3>From Lagos</h3>
+      <ol>
+        <li><span><strong>Travel to Onitsha</strong> and stop at Southeast Park.</span></li>
+        <li><span><strong>Take a motor from Southeast Park</strong> to Ntueke Junction.</span></li>
+        <li><span><strong>Take an okada from Ntueke Junction</strong> to Eke Ogboza or Hall Ogboza.</span></li>
+      </ol>
+      <div class="map">
+        <iframe title="Google Map showing Eke Ogboza, Ogboza Amanator, Imo State" src="https://www.google.com/maps?q=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+
+    <div class="route" id="route-onitsha" role="tabpanel" aria-labelledby="tab-onitsha">
+      <h3>From Onitsha</h3>
+      <ol>
+        <li><span><strong>Board a motor at Southeast Park</strong>, Onitsha.</span></li>
+        <li><span><strong>Take a motor from Southeast Park</strong> to Ntueke Junction.</span></li>
+        <li><span><strong>Take an okada from Ntueke Junction</strong> to Eke Ogboza or Hall Ogboza.</span></li>
+      </ol>
+      <div class="map">
+        <iframe title="Google Map showing Eke Ogboza, Ogboza Amanator, Imo State" src="https://www.google.com/maps?q=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Eke+Ogboza%2C+Ogboza+Amanator%2C+Imo+State" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+
+    <p class="note rv">A motor is a shared minibus or car taxi. An okada is a motorcycle taxi.</p>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <p class="kicker rv">Our story</p>
+    <h2 class="rv" style="--d:.1s">Moments of grace</h2>
+    <div class="gallery">
+      <button data-src="photos/photo-2.jpeg" style="--d:0s" aria-label="View photo 1"><img src="photos/photo-2.jpeg" alt="Chikamso and Chigekwu embracing in purple" loading="lazy" /></button>
+      <button data-src="photos/photo-3.jpeg" style="--d:.1s" aria-label="View photo 2"><img src="photos/photo-3.jpeg" alt="Couple seated in traditional black and gold attire" loading="lazy" /></button>
+      <button data-src="photos/photo-4.jpeg" style="--d:.2s" aria-label="View photo 3"><img src="photos/photo-4.jpeg" alt="Couple in traditional attire with coral beads" loading="lazy" /></button>
+      <button data-src="photos/photo-5.jpeg" style="--d:.3s" aria-label="View photo 4"><img src="photos/photo-5.jpeg" alt="Couple smiling in traditional attire" loading="lazy" /></button>
+      <button data-src="photos/photo-6.jpeg" style="--d:.4s" aria-label="View photo 5"><img src="photos/photo-6.jpeg" alt="Couple standing together in traditional attire" loading="lazy" /></button>
+      <button data-src="photos/photo-7.jpeg" style="--d:.5s" aria-label="View photo 6"><img src="photos/photo-7.jpeg" alt="Couple in purple, side by side" loading="lazy" /></button>
+    </div>
+  </div>
+</section>
+
+<section id="rsvp">
+  <div class="wrap">
+    <p class="kicker rv">Respond</p>
+    <h2 class="rv" style="--d:.1s">Will you join us?</h2>
+    <p class="sub rv" style="--d:.15s">Kindly confirm your attendance below.</p>
+
+    <form id="rsvp-form" class="rsvp-form rv" style="--d:.2s" novalidate>
+      <label>
+        Full name
+        <input name="name" type="text" autocomplete="name" placeholder="Mr. &amp; Mrs. Example" required />
+      </label>
+
+      <fieldset>
+        <legend>Attendance</legend>
+        <div class="choices">
+          <label><input type="radio" name="attending" value="yes" required /><span>Joyfully accept</span></label>
+          <label><input type="radio" name="attending" value="no" /><span>Regretfully decline</span></label>
+        </div>
+      </fieldset>
+
+      <label>
+        Email
+        <input name="email" type="email" autocomplete="email" placeholder="you@example.com" />
+      </label>
+
+      <label>
+        Number of guests
+        <select name="guests">
+          <option value="1">Just me</option>
+          <option value="2">Two of us</option>
+          <option value="3">Three or more</option>
+        </select>
+      </label>
+
+      <label>
+        A message for the couple
+        <textarea name="message" placeholder="Share a prayer, a wish, or a memory"></textarea>
+      </label>
+
+      <button class="submit" type="submit">Send my response</button>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="rv">
+  <p class="song">Our song</p>
+  <p class="script">Ìyàwó Mi</p>
+  <p class="song">by Timi Dakolo</p>
+  <div class="song-links">
+    <a class="btn" href="https://www.youtube.com/results?search_query=%C3%8Cy%C3%A0w%C3%B3+Mi+Timi+Dakolo" target="_blank" rel="noopener">Listen on YouTube</a>
+    <a class="btn" href="https://open.spotify.com/search/%C3%8Cy%C3%A0w%C3%B3%20Mi%20Timi%20Dakolo" target="_blank" rel="noopener">Listen on Spotify</a>
+  </div>
+  <p class="script">Chikamso &amp; Chigekwu</p>
+  <p>We can't wait to share this blessed day with you.</p>
+  <p class="hashtag" style="color:var(--lilac);font-family:var(--sans);font-style:normal;margin-top:.8rem;">#PreciousPeace2027</p>
+</footer>
+
+<nav class="nav" aria-label="Page sections">
+  <a href="#top">Top</a>
+  <a href="#details">Details</a>
+  <a href="#travel">Travel</a>
+  <a href="#gallery">Photos</a>
+  <a href="#rsvp">RSVP</a>
+  <button id="music" aria-pressed="false">Play music</button>
+</nav>
+
+<dialog id="lightbox"><img src="" alt="" /></dialog>
+
+<audio id="song" src="music/Timi_Dakolo_-_Iyawo_Mi_CeeNaija.com_.mp3" loop preload="none"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
