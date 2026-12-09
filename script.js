@@ -6,6 +6,7 @@
     if (opened) return;
     opened = true;
     envelope.classList.add('open');
+    playMusic();
     setTimeout(() => document.body.classList.add('revealed'), 1100);
     setTimeout(() => cover.classList.add('gone'), 1500);
     setTimeout(() => { cover.style.display = 'none'; }, 2700);
@@ -13,6 +14,38 @@
   envelope.addEventListener('click', openInvite);
   envelope.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openInvite(); }
+  });
+
+  // ---- Music ----
+  const song = document.getElementById('song');
+  const musicBtn = document.getElementById('music');
+  let musicOn = false;
+  function setMusic(on) {
+    musicOn = on;
+    musicBtn.textContent = on ? 'Pause music' : 'Play music';
+    musicBtn.setAttribute('aria-pressed', String(on));
+  }
+  async function playMusic() {
+    try {
+      await song.play();
+      setMusic(true);
+    } catch (err) {
+      setMusic(false);
+      musicBtn.textContent = 'Tap to play music';
+    }
+  }
+  musicBtn.addEventListener('click', () => {
+    if (musicOn) {
+      song.pause();
+      setMusic(false);
+    } else {
+      playMusic();
+    }
+  });
+  song.addEventListener('error', () => {
+    setMusic(false);
+    musicBtn.textContent = 'Music unavailable';
+    musicBtn.disabled = true;
   });
 
   // ---- Scroll reveals ----
@@ -71,10 +104,8 @@
   });
   lightbox.addEventListener('click', () => lightbox.close());
 
-  // ---- RSVP (client-side only; nothing is stored or sent yet) ----
-  
-    // ---- RSVP: sends each response to a Google Sheet ----
-  const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwuUM6QAr4OvksM1udJ7r7zfVuySVO5d4-ooMJrKk5g3pcM4zqMvfxB_aPSH3UPzB2KFQ/exec'
+  // ---- RSVP: sends each response to a Google Sheet ----
+  const RSVP_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwuUM6QAr4OvksM1udJ7r7zfVuySVO5d4-ooMJrKk5g3pcM4zqMvfxB_aPSH3UPzB2KFQ/exec';
 
   const form = document.getElementById('rsvp-form');
   const status = document.getElementById('status');
@@ -104,10 +135,18 @@
     submitBtn.disabled = true;
     status.textContent = 'Sending your response...';
     try {
+      const payload = new URLSearchParams({
+        name,
+        attending,
+        email,
+        guests: data.get('guests')?.toString() || '1',
+        message: data.get('message')?.toString().trim() || '',
+        timestamp: new Date().toISOString()
+      });
       await fetch(RSVP_ENDPOINT, {
         method: 'POST',
         mode: 'no-cors',
-        body: new URLSearchParams(data)
+        body: payload
       });
       status.textContent = attending === 'yes'
         ? `Thank you, ${name}. We cannot wait to celebrate with you.`
