@@ -6,7 +6,6 @@
     if (opened) return;
     opened = true;
     envelope.classList.add('open');
-    playMusic();
     setTimeout(() => document.body.classList.add('revealed'), 1100);
     setTimeout(() => cover.classList.add('gone'), 1500);
     setTimeout(() => { cover.style.display = 'none'; }, 2700);
@@ -23,28 +22,6 @@
     });
   }, { threshold: 0.15 });
   document.querySelectorAll('.rv, .gallery button').forEach((el) => io.observe(el));
-
-  // ---- Music ----
-  const song = document.getElementById('song');
-  const musicBtn = document.getElementById('music');
-  let musicOn = false;
-  function setMusic(on) {
-    musicOn = on;
-    musicBtn.textContent = on ? 'Pause music' : 'Play music';
-    musicBtn.setAttribute('aria-pressed', String(on));
-  }
-  async function playMusic() {
-    try { await song.play(); setMusic(true); }
-    catch (err) { setMusic(false); noTrack(); }
-  }
-  function noTrack() {
-    musicBtn.textContent = 'No track yet';
-    musicBtn.disabled = true;
-  }
-  musicBtn.addEventListener('click', () => {
-    if (musicOn) { song.pause(); setMusic(false); } else { playMusic(); }
-  });
-  song.addEventListener('error', () => { setMusic(false); noTrack(); });
 
   // ---- Countdown (Nigeria is UTC+1, no daylight saving) ----
   const target = new Date('2027-01-02T10:00:00+01:00').getTime();

@@ -349,10 +349,6 @@
   .route .btn { display: block; width: max-content; margin: 1rem auto 0; }
 
 
-  footer .song { font-family: var(--sans); font-style: normal; font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--lilac); margin-bottom: .6rem; }
-  footer .song-links { display: flex; justify-content: center; gap: .6rem; flex-wrap: wrap; margin: 1rem 0 1.6rem; }
-  footer .song-links .btn { margin-top: 0; }
-
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
     .rv, .gallery button, .hero .r { opacity: 1 !important; transform: none !important; }
