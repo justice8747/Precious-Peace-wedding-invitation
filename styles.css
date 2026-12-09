@@ -278,7 +278,7 @@
   fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: .5rem; }
   legend { font-size: .9rem; color: var(--silver); margin-bottom: .4rem; padding: 0; }
   .choices { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
-  .choices input { position: absolute; opacity: 0; pointer-events: none; }
+  .choices input { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; opacity: 0; pointer-events: none; }
   .choices label {
     display: block; text-align: center; padding: .85rem .5rem; cursor: pointer; border-radius: 999px;
     border: 1px solid var(--line); color: var(--ivory);
@@ -348,6 +348,50 @@
   .route .map iframe { width: 100%; height: 260px; border: 0; border-radius: 14px; display: block; }
   .route .btn { display: block; width: max-content; margin: 1rem auto 0; }
 
+  @media (max-width: 600px) {
+    body { padding-bottom: 7rem; }
+    section { padding: 4rem 0; }
+    .wrap { padding: 0 1.15rem; }
+    h2 { font-size: 2rem; }
+    .hero { min-height: 560px; }
+    .hero-text { padding: 0 1rem 5.5rem; }
+    .names-hero .script { font-size: clamp(3rem, 14vw, 4.2rem); }
+    .date { font-size: 1.3rem; }
+    .count { gap: .35rem; }
+    .count div { padding: .95rem 0; }
+    .count span { font-size: 2rem; }
+    .invite-card { padding: 2.7rem 1.1rem 2rem; }
+    .invite-card .flower { width: 90px; height: 90px; }
+    .invite-card .flower.tl { top: -22px; left: -22px; }
+    .invite-card .flower.tr { top: -22px; right: -22px; }
+    .invite-card .flower.bl { bottom: -22px; left: -22px; }
+    .invite-card .flower.br { bottom: -22px; right: -22px; }
+    .event { padding: 1.6rem 1rem; }
+    .colours { gap: .75rem; }
+    .colours i { width: 46px; height: 46px; }
+    .route { padding: 1.4rem 1rem; }
+    .route li { grid-template-columns: 2rem 1fr; gap: .65rem; }
+    .route li::before { width: 2rem; height: 2rem; }
+    .route .map iframe { height: 220px; }
+    .gallery { gap: .45rem; }
+    .gallery button { border-radius: 10px; }
+    .nav {
+      width: calc(100% - 1rem); max-width: 430px;
+      flex-wrap: wrap; justify-content: center; gap: .1rem;
+      border-radius: 18px;
+    }
+    .nav a, .nav button {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 42px; padding: .45rem .62rem; font-size: .75rem;
+    }
+  }
+
+  @media (max-width: 360px) {
+    .wrap { padding: 0 1rem; }
+    .nav a, .nav button { padding: .4rem .5rem; font-size: .72rem; }
+    .choices { gap: .4rem; }
+    .choices label { padding: .75rem .35rem; font-size: .9rem; }
+  }
 
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
